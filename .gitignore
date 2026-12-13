@@ -15,3 +15,6 @@ panitiapintar-docs.zip
 /data/
 .next-e2e/
 .next-eval/
+
+.vercel
+.env*

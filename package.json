@@ -17,6 +17,7 @@
     "test:security": "vitest run --project security",
     "test:e2e": "playwright test",
     "seed:build": "tsx scripts/build-seed.ts",
+    "db:remote-sql": "node scripts/remote-sql.mjs",
     "check:secrets": "node scripts/check-secrets.mjs --all",
     "audit:key-rotated": "tsx --env-file=.env.local scripts/audit-key-rotated.ts",
     "eval": "tsx eval/run-eval.ts"
